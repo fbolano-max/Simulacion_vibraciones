@@ -1,0 +1,6 @@
+# Dependencias del simulador (Python 3.10 o superior).
+# Tkinter viene incluido con Python (en Linux: sudo apt install python3-tk).
+numpy>=1.24
+scipy>=1.10
+matplotlib>=3.7
+pandas>=2.0

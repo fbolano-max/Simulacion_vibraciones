@@ -1,0 +1,716 @@
+[
+ {
+  "seccion": "Arranque",
+  "prueba": "La ventana principal abre con 3 pestañas",
+  "estado": "APROBADO",
+  "detalle": "['1. Vibración libre (1 GDL)', '2. Vibración forzada (1 GDL)', '3. Sistema de 2 GDL (cuarto de vehículo)']"
+ },
+ {
+  "seccion": "Arranque",
+  "prueba": "Al menos 5 tipos de controles",
+  "estado": "APROBADO",
+  "detalle": "['Button', 'Checkbutton', 'Combobox', 'Entry', 'Radiobutton', 'Scale']"
+ },
+ {
+  "seccion": "Arranque",
+  "prueba": "Gráficas incrustadas con barra de navegación",
+  "estado": "APROBADO",
+  "detalle": ""
+ },
+ {
+  "seccion": "Módulo 1",
+  "prueba": "Simula con valores por defecto al abrir",
+  "estado": "APROBADO",
+  "detalle": "tipo=Subamortiguado"
+ },
+ {
+  "seccion": "Módulo 1",
+  "prueba": "ωn, fn, Tn, cc, ζ, ωd (m=1, k=400, c=4)",
+  "estado": "APROBADO",
+  "detalle": "wn=20.0000, zeta=0.1000, wd=19.8997"
+ },
+ {
+  "seccion": "Módulo 1",
+  "prueba": "Cuadro de resultados muestra tipo y RMSE",
+  "estado": "APROBADO",
+  "detalle": "Tipo de amortiguamiento: Subamortiguado"
+ },
+ {
+  "seccion": "Módulo 1",
+  "prueba": "4 gráficas con datos (x, fase, energía, error)",
+  "estado": "APROBADO",
+  "detalle": "[3, 2, 3, 2]"
+ },
+ {
+  "seccion": "Módulo 1",
+  "prueba": "Botón de opción «Ingresar ζ» activa ζ y desactiva c",
+  "estado": "APROBADO",
+  "detalle": ""
+ },
+ {
+  "seccion": "Módulo 1",
+  "prueba": "Deslizador de ζ actualiza el campo ζ",
+  "estado": "APROBADO",
+  "detalle": "0.37"
+ },
+ {
+  "seccion": "Módulo 1",
+  "prueba": "ζ=0.0 con RK45: clasificación, RMSE y energía",
+  "estado": "APROBADO",
+  "detalle": "Sin amortiguamiento, RMSE=1.04e-10, RK4=6.68e-09"
+ },
+ {
+  "seccion": "Módulo 1",
+  "prueba": "ζ=0.0 con RK23: clasificación, RMSE y energía",
+  "estado": "APROBADO",
+  "detalle": "Sin amortiguamiento, RMSE=7.10e-10, RK4=6.68e-09"
+ },
+ {
+  "seccion": "Módulo 1",
+  "prueba": "ζ=0.0 con DOP853: clasificación, RMSE y energía",
+  "estado": "APROBADO",
+  "detalle": "Sin amortiguamiento, RMSE=5.04e-12, RK4=6.68e-09"
+ },
+ {
+  "seccion": "Módulo 1",
+  "prueba": "ζ=0.0 con LSODA: clasificación, RMSE y energía",
+  "estado": "APROBADO",
+  "detalle": "Sin amortiguamiento, RMSE=2.24e-10, RK4=6.68e-09"
+ },
+ {
+  "seccion": "Módulo 1",
+  "prueba": "ζ=0.3 con RK45: clasificación, RMSE y energía",
+  "estado": "APROBADO",
+  "detalle": "Subamortiguado, RMSE=1.07e-12, RK4=3.65e-11"
+ },
+ {
+  "seccion": "Módulo 1",
+  "prueba": "ζ=0.3 con RK23: clasificación, RMSE y energía",
+  "estado": "APROBADO",
+  "detalle": "Subamortiguado, RMSE=6.16e-12, RK4=3.65e-11"
+ },
+ {
+  "seccion": "Módulo 1",
+  "prueba": "ζ=0.3 con DOP853: clasificación, RMSE y energía",
+  "estado": "APROBADO",
+  "detalle": "Subamortiguado, RMSE=1.16e-13, RK4=3.65e-11"
+ },
+ {
+  "seccion": "Módulo 1",
+  "prueba": "ζ=0.3 con LSODA: clasificación, RMSE y energía",
+  "estado": "APROBADO",
+  "detalle": "Subamortiguado, RMSE=1.56e-12, RK4=3.65e-11"
+ },
+ {
+  "seccion": "Módulo 1",
+  "prueba": "ζ=1.0 con RK45: clasificación, RMSE y energía",
+  "estado": "APROBADO",
+  "detalle": "Críticamente amortiguado, RMSE=1.39e-13, RK4=2.23e-11"
+ },
+ {
+  "seccion": "Módulo 1",
+  "prueba": "ζ=1.0 con RK23: clasificación, RMSE y energía",
+  "estado": "APROBADO",
+  "detalle": "Críticamente amortiguado, RMSE=1.45e-12, RK4=2.23e-11"
+ },
+ {
+  "seccion": "Módulo 1",
+  "prueba": "ζ=1.0 con DOP853: clasificación, RMSE y energía",
+  "estado": "APROBADO",
+  "detalle": "Críticamente amortiguado, RMSE=2.46e-13, RK4=2.23e-11"
+ },
+ {
+  "seccion": "Módulo 1",
+  "prueba": "ζ=1.0 con LSODA: clasificación, RMSE y energía",
+  "estado": "APROBADO",
+  "detalle": "Críticamente amortiguado, RMSE=3.55e-13, RK4=2.23e-11"
+ },
+ {
+  "seccion": "Módulo 1",
+  "prueba": "ζ=2.5 con RK45: clasificación, RMSE y energía",
+  "estado": "APROBADO",
+  "detalle": "Sobreamortiguado, RMSE=2.60e-13, RK4=1.01e-10"
+ },
+ {
+  "seccion": "Módulo 1",
+  "prueba": "ζ=2.5 con RK23: clasificación, RMSE y energía",
+  "estado": "APROBADO",
+  "detalle": "Sobreamortiguado, RMSE=2.72e-12, RK4=1.01e-10"
+ },
+ {
+  "seccion": "Módulo 1",
+  "prueba": "ζ=2.5 con DOP853: clasificación, RMSE y energía",
+  "estado": "APROBADO",
+  "detalle": "Sobreamortiguado, RMSE=3.04e-14, RK4=1.01e-10"
+ },
+ {
+  "seccion": "Módulo 1",
+  "prueba": "ζ=2.5 con LSODA: clasificación, RMSE y energía",
+  "estado": "APROBADO",
+  "detalle": "Sobreamortiguado, RMSE=1.16e-12, RK4=1.01e-10"
+ },
+ {
+  "seccion": "Módulo 1",
+  "prueba": "Crítico regresa al equilibrio antes que sobreamortiguado",
+  "estado": "APROBADO",
+  "detalle": "t(2 %): ζ=1 → 0.292 s, ζ=2,5 → 0.949 s"
+ },
+ {
+  "seccion": "Módulo 1",
+  "prueba": "Subamortiguado oscila y sobreamortiguado no oscila",
+  "estado": "APROBADO",
+  "detalle": "cruces por cero: 32 y 0"
+ },
+ {
+  "seccion": "Módulo 1",
+  "prueba": "Botón de opción «Ingresar c» reactiva c",
+  "estado": "APROBADO",
+  "detalle": ""
+ },
+ {
+  "seccion": "Módulo 1",
+  "prueba": "Acepta coma decimal (m = 1,5)",
+  "estado": "APROBADO",
+  "detalle": ""
+ },
+ {
+  "seccion": "Módulo 1",
+  "prueba": "Casillas «analítica» y «RK4» quitan curvas",
+  "estado": "APROBADO",
+  "detalle": "3 → 1"
+ },
+ {
+  "seccion": "Módulo 1",
+  "prueba": "Superponer conserva simulaciones anteriores (fase)",
+  "estado": "APROBADO",
+  "detalle": "[4, 6, 8]"
+ },
+ {
+  "seccion": "Módulo 1",
+  "prueba": "Cada simulación superpuesta tiene otro color",
+  "estado": "APROBADO",
+  "detalle": "4"
+ },
+ {
+  "seccion": "Módulo 1",
+  "prueba": "Botón Limpiar borra gráficas y resultados",
+  "estado": "APROBADO",
+  "detalle": ""
+ },
+ {
+  "seccion": "Módulo 1",
+  "prueba": "Exportar sin simular avisa sin fallar",
+  "estado": "APROBADO",
+  "detalle": ""
+ },
+ {
+  "seccion": "Módulo 1",
+  "prueba": "Exportar CSV con tiempo, desplazamiento, velocidad y energía",
+  "estado": "APROBADO",
+  "detalle": "3183 filas, 10 columnas"
+ },
+ {
+  "seccion": "Módulo 1",
+  "prueba": "Exportar PNG válido",
+  "estado": "APROBADO",
+  "detalle": "300414 bytes"
+ },
+ {
+  "seccion": "Módulo 1",
+  "prueba": "Entrada inválida m = «»",
+  "estado": "APROBADO",
+  "detalle": "El campo «masa m» está vacío."
+ },
+ {
+  "seccion": "Módulo 1",
+  "prueba": "Entrada inválida m = «abc»",
+  "estado": "APROBADO",
+  "detalle": "El campo «masa m» debe ser un número (se escribió «abc»)."
+ },
+ {
+  "seccion": "Módulo 1",
+  "prueba": "Entrada inválida m = «0»",
+  "estado": "APROBADO",
+  "detalle": "El parámetro 'm' debe ser mayor que cero (se recibió 0)."
+ },
+ {
+  "seccion": "Módulo 1",
+  "prueba": "Entrada inválida m = «-2»",
+  "estado": "APROBADO",
+  "detalle": "El parámetro 'm' debe ser mayor que cero (se recibió -2)."
+ },
+ {
+  "seccion": "Módulo 1",
+  "prueba": "Entrada inválida m = «nan»",
+  "estado": "APROBADO",
+  "detalle": "El campo «masa m» debe ser un número finito."
+ },
+ {
+  "seccion": "Módulo 1",
+  "prueba": "Entrada inválida m = «inf»",
+  "estado": "APROBADO",
+  "detalle": "El campo «masa m» debe ser un número finito."
+ },
+ {
+  "seccion": "Módulo 1",
+  "prueba": "Entrada inválida k = «0»",
+  "estado": "APROBADO",
+  "detalle": "El parámetro 'k' debe ser mayor que cero (se recibió 0)."
+ },
+ {
+  "seccion": "Módulo 1",
+  "prueba": "Entrada inválida k = «-400»",
+  "estado": "APROBADO",
+  "detalle": "El parámetro 'k' debe ser mayor que cero (se recibió -400)."
+ },
+ {
+  "seccion": "Módulo 1",
+  "prueba": "Entrada inválida c = «-0.1»",
+  "estado": "APROBADO",
+  "detalle": "El parámetro 'c' no puede ser negativo (se recibió -0.1)."
+ },
+ {
+  "seccion": "Módulo 1",
+  "prueba": "Entrada inválida x₀ = «x»",
+  "estado": "APROBADO",
+  "detalle": "El campo «x₀» debe ser un número (se escribió «x»)."
+ },
+ {
+  "seccion": "Módulo 1",
+  "prueba": "Entrada inválida v₀ = «1..2»",
+  "estado": "APROBADO",
+  "detalle": "El campo «v₀» debe ser un número (se escribió «1..2»)."
+ },
+ {
+  "seccion": "Módulo 1",
+  "prueba": "Entrada inválida tiempo = «0»",
+  "estado": "APROBADO",
+  "detalle": "El tiempo de simulación debe estar entre 0 y 500 s."
+ },
+ {
+  "seccion": "Módulo 1",
+  "prueba": "Entrada inválida tiempo = «-5»",
+  "estado": "APROBADO",
+  "detalle": "El tiempo de simulación debe estar entre 0 y 500 s."
+ },
+ {
+  "seccion": "Módulo 1",
+  "prueba": "Entrada inválida tiempo = «1000»",
+  "estado": "APROBADO",
+  "detalle": "El tiempo de simulación debe estar entre 0 y 500 s."
+ },
+ {
+  "seccion": "Módulo 1",
+  "prueba": "Entrada inválida k (demasiados ciclos) = «1e10»",
+  "estado": "APROBADO",
+  "detalle": "El tiempo de simulación abarca 79,577 ciclos del periodo más corto (6.28e-05 s). Reduzca el tiempo a menos de 0.314 s."
+ },
+ {
+  "seccion": "Módulo 1",
+  "prueba": "Entrada inválida ζ = «-0.2»",
+  "estado": "APROBADO",
+  "detalle": "El parámetro 'zeta' no puede ser negativo (se recibió -0.2)."
+ },
+ {
+  "seccion": "Módulo 1",
+  "prueba": "Entrada inválida ζ = «dos»",
+  "estado": "APROBADO",
+  "detalle": "El campo «razón ζ» debe ser un número (se escribió «dos»)."
+ },
+ {
+  "seccion": "Módulo 2",
+  "prueba": "Simula con valores por defecto",
+  "estado": "APROBADO",
+  "detalle": ""
+ },
+ {
+  "seccion": "Módulo 2",
+  "prueba": "Lista «Fuerza armónica» activa solo sus campos",
+  "estado": "APROBADO",
+  "detalle": ""
+ },
+ {
+  "seccion": "Módulo 2",
+  "prueba": "Fuerza armónica, r=0.500: RMSE, amplitud estacionaria y aviso",
+  "estado": "APROBADO",
+  "detalle": "RMSE=3.7e-12, X=1.6520e-02 m, X_sim=1.6520e-02 m, aviso=no"
+ },
+ {
+  "seccion": "Módulo 2",
+  "prueba": "Fuerza armónica, r=0.950: RMSE, amplitud estacionaria y aviso",
+  "estado": "APROBADO",
+  "detalle": "RMSE=4.3e-11, X=5.8533e-02 m, X_sim=5.8532e-02 m, aviso=sí"
+ },
+ {
+  "seccion": "Módulo 2",
+  "prueba": "Fuerza armónica, r=1.000: RMSE, amplitud estacionaria y aviso",
+  "estado": "APROBADO",
+  "detalle": "RMSE=5.2e-11, X=6.2500e-02 m, X_sim=6.2498e-02 m, aviso=sí"
+ },
+ {
+  "seccion": "Módulo 2",
+  "prueba": "Fuerza armónica, r=1.150: RMSE, amplitud estacionaria y aviso",
+  "estado": "APROBADO",
+  "detalle": "RMSE=1.7e-11, X=3.1557e-02 m, X_sim=3.1556e-02 m, aviso=sí"
+ },
+ {
+  "seccion": "Módulo 2",
+  "prueba": "Fuerza armónica, r=2.000: RMSE, amplitud estacionaria y aviso",
+  "estado": "APROBADO",
+  "detalle": "RMSE=8.6e-13, X=4.1301e-03 m, X_sim=4.1301e-03 m, aviso=no"
+ },
+ {
+  "seccion": "Módulo 2",
+  "prueba": "Lista «Desbalance rotatorio» activa solo sus campos",
+  "estado": "APROBADO",
+  "detalle": ""
+ },
+ {
+  "seccion": "Módulo 2",
+  "prueba": "Desbalance rotatorio, r=0.500: RMSE, amplitud estacionaria y aviso",
+  "estado": "APROBADO",
+  "detalle": "RMSE=1.2e-13, X=1.6520e-04 m, X_sim=1.6520e-04 m, aviso=no"
+ },
+ {
+  "seccion": "Módulo 2",
+  "prueba": "Desbalance rotatorio, r=0.950: RMSE, amplitud estacionaria y aviso",
+  "estado": "APROBADO",
+  "detalle": "RMSE=2.4e-12, X=2.1130e-03 m, X_sim=2.1130e-03 m, aviso=sí"
+ },
+ {
+  "seccion": "Módulo 2",
+  "prueba": "Desbalance rotatorio, r=1.000: RMSE, amplitud estacionaria y aviso",
+  "estado": "APROBADO",
+  "detalle": "RMSE=3.0e-12, X=2.5000e-03 m, X_sim=2.5000e-03 m, aviso=sí"
+ },
+ {
+  "seccion": "Módulo 2",
+  "prueba": "Desbalance rotatorio, r=1.150: RMSE, amplitud estacionaria y aviso",
+  "estado": "APROBADO",
+  "detalle": "RMSE=1.5e-12, X=1.6693e-03 m, X_sim=1.6693e-03 m, aviso=sí"
+ },
+ {
+  "seccion": "Módulo 2",
+  "prueba": "Desbalance rotatorio, r=2.000: RMSE, amplitud estacionaria y aviso",
+  "estado": "APROBADO",
+  "detalle": "RMSE=2.9e-13, X=6.6082e-04 m, X_sim=6.6082e-04 m, aviso=no"
+ },
+ {
+  "seccion": "Módulo 2",
+  "prueba": "Lista «Movimiento de la base» activa solo sus campos",
+  "estado": "APROBADO",
+  "detalle": ""
+ },
+ {
+  "seccion": "Módulo 2",
+  "prueba": "Movimiento de la base, r=0.500: RMSE, amplitud estacionaria y aviso",
+  "estado": "APROBADO",
+  "detalle": "RMSE=2.1e-12, X=1.3282e-02 m, X_sim=1.3282e-02 m, aviso=no"
+ },
+ {
+  "seccion": "Módulo 2",
+  "prueba": "Movimiento de la base, r=0.950: RMSE, amplitud estacionaria y aviso",
+  "estado": "APROBADO",
+  "detalle": "RMSE=3.5e-11, X=4.7664e-02 m, X_sim=4.7664e-02 m, aviso=sí"
+ },
+ {
+  "seccion": "Módulo 2",
+  "prueba": "Movimiento de la base, r=1.000: RMSE, amplitud estacionaria y aviso",
+  "estado": "APROBADO",
+  "detalle": "RMSE=4.2e-11, X=5.0990e-02 m, X_sim=5.0990e-02 m, aviso=sí"
+ },
+ {
+  "seccion": "Módulo 2",
+  "prueba": "Movimiento de la base, r=1.150: RMSE, amplitud estacionaria y aviso",
+  "estado": "APROBADO",
+  "detalle": "RMSE=1.5e-11, X=2.5904e-02 m, X_sim=2.5904e-02 m, aviso=sí"
+ },
+ {
+  "seccion": "Módulo 2",
+  "prueba": "Movimiento de la base, r=2.000: RMSE, amplitud estacionaria y aviso",
+  "estado": "APROBADO",
+  "detalle": "RMSE=8.3e-13, X=3.5586e-03 m, X_sim=3.5575e-03 m, aviso=no"
+ },
+ {
+  "seccion": "Módulo 2",
+  "prueba": "Deslizador r actualiza ω = r·ωn",
+  "estado": "APROBADO",
+  "detalle": "10"
+ },
+ {
+  "seccion": "Módulo 2",
+  "prueba": "Aislamiento: TR < 1 cuando r > √2",
+  "estado": "APROBADO",
+  "detalle": "TR(2)=0.356"
+ },
+ {
+  "seccion": "Módulo 2",
+  "prueba": "Casilla ω = 2πV/λ calcula ω (V=12,5 m/s, λ=10 m)",
+  "estado": "APROBADO",
+  "detalle": "7.854"
+ },
+ {
+  "seccion": "Módulo 2",
+  "prueba": "Resonancia exacta sin amortiguamiento (crecimiento lineal)",
+  "estado": "APROBADO",
+  "detalle": "RMSE=4.8e-09, X=inf"
+ },
+ {
+  "seccion": "Módulo 2",
+  "prueba": "Superponer agrega la curva M(r) del nuevo ζ",
+  "estado": "APROBADO",
+  "detalle": "11 → 13"
+ },
+ {
+  "seccion": "Módulo 2",
+  "prueba": "Exportar CSV (incluye estacionaria y transitoria) y PNG",
+  "estado": "APROBADO",
+  "detalle": "12 columnas"
+ },
+ {
+  "seccion": "Módulo 2",
+  "prueba": "Limpiar borra gráficas y la advertencia",
+  "estado": "APROBADO",
+  "detalle": ""
+ },
+ {
+  "seccion": "Módulo 2",
+  "prueba": "Entrada inválida ω = «0»",
+  "estado": "APROBADO",
+  "detalle": "El parámetro 'omega' debe ser mayor que cero (se recibió 0)."
+ },
+ {
+  "seccion": "Módulo 2",
+  "prueba": "Entrada inválida ω = «-3»",
+  "estado": "APROBADO",
+  "detalle": "El parámetro 'omega' debe ser mayor que cero (se recibió -3)."
+ },
+ {
+  "seccion": "Módulo 2",
+  "prueba": "Entrada inválida c = «-1»",
+  "estado": "APROBADO",
+  "detalle": "El parámetro 'c' no puede ser negativo (se recibió -1)."
+ },
+ {
+  "seccion": "Módulo 2",
+  "prueba": "Entrada inválida m = «0»",
+  "estado": "APROBADO",
+  "detalle": "El parámetro 'm' debe ser mayor que cero (se recibió 0)."
+ },
+ {
+  "seccion": "Módulo 2",
+  "prueba": "Entrada inválida F₀ = «abc»",
+  "estado": "APROBADO",
+  "detalle": "El campo «F₀» debe ser un número (se escribió «abc»)."
+ },
+ {
+  "seccion": "Módulo 2",
+  "prueba": "Entrada inválida tiempo = «600»",
+  "estado": "APROBADO",
+  "detalle": "El tiempo de simulación debe estar entre 0 y 500 s."
+ },
+ {
+  "seccion": "Módulo 2",
+  "prueba": "Entrada inválida m₀ = «-1»",
+  "estado": "APROBADO",
+  "detalle": "El parámetro 'm0' no puede ser negativo (se recibió -1)."
+ },
+ {
+  "seccion": "Módulo 2",
+  "prueba": "Entrada inválida e = «-0.01»",
+  "estado": "APROBADO",
+  "detalle": "El parámetro 'e' no puede ser negativo (se recibió -0.01)."
+ },
+ {
+  "seccion": "Módulo 2",
+  "prueba": "Entrada inválida V = «0»",
+  "estado": "APROBADO",
+  "detalle": "El parámetro 'V' debe ser mayor que cero (se recibió 0)."
+ },
+ {
+  "seccion": "Módulo 2",
+  "prueba": "Entrada inválida λ = «-3»",
+  "estado": "APROBADO",
+  "detalle": "El parámetro 'lambda' debe ser mayor que cero (se recibió -3)."
+ },
+ {
+  "seccion": "Módulo 3",
+  "prueba": "Frecuencias de eigh = raíces de det(K − ω²M) = 0",
+  "estado": "APROBADO",
+  "detalle": "f = [ 1.30580306 14.59503181]"
+ },
+ {
+  "seccion": "Módulo 3",
+  "prueba": "Modo 1 en fase y modo 2 en contrafase",
+  "estado": "APROBADO",
+  "detalle": ""
+ },
+ {
+  "seccion": "Módulo 3",
+  "prueba": "Respuesta libre: RMSE frente a e^(At)·y0",
+  "estado": "APROBADO",
+  "detalle": "5.27e-14"
+ },
+ {
+  "seccion": "Módulo 3",
+  "prueba": "C = 0: energía constante y RMSE frente a superposición modal",
+  "estado": "APROBADO",
+  "detalle": "ΔE/E=8.9e-09, RMSE=6.4e-11"
+ },
+ {
+  "seccion": "Módulo 3",
+  "prueba": "Excitar solo el modo 1: forma modal constante y frecuencia f1",
+  "estado": "APROBADO",
+  "detalle": "f dominante=1.249 Hz, f1=1.306 Hz"
+ },
+ {
+  "seccion": "Módulo 3",
+  "prueba": "Excitar solo el modo 2: forma modal constante y frecuencia f2",
+  "estado": "APROBADO",
+  "detalle": "f dominante=14.993 Hz, f2=14.595 Hz"
+ },
+ {
+  "seccion": "Módulo 3",
+  "prueba": "Reductor a 20 km/h: coincide con la tabla del informe",
+  "estado": "APROBADO",
+  "detalle": "a2 máx=3.988 (informe 3.988) m/s², x2 máx=0.0960 m"
+ },
+ {
+  "seccion": "Módulo 3",
+  "prueba": "Reductor: la vía vuelve a cero y la respuesta decae",
+  "estado": "APROBADO",
+  "detalle": ""
+ },
+ {
+  "seccion": "Módulo 3",
+  "prueba": "Ondulada a 45 km/h: amplificación cercana a la resonancia (> 1,5·Y)",
+  "estado": "APROBADO",
+  "detalle": "x2 estacionaria=1.73 cm"
+ },
+ {
+  "seccion": "Módulo 3",
+  "prueba": "Superponer compara original y propuesta",
+  "estado": "APROBADO",
+  "detalle": ""
+ },
+ {
+  "seccion": "Módulo 3",
+  "prueba": "Exportar CSV (x1, v1, x2, v2, energía) y PNG",
+  "estado": "APROBADO",
+  "detalle": "4626 filas"
+ },
+ {
+  "seccion": "Módulo 3",
+  "prueba": "Animar abre la ventana de animación sin errores",
+  "estado": "APROBADO",
+  "detalle": ""
+ },
+ {
+  "seccion": "Módulo 3",
+  "prueba": "Entrada inválida m₂ = «-1»",
+  "estado": "APROBADO",
+  "detalle": "El parámetro 'm2' debe ser mayor que cero (se recibió -1)."
+ },
+ {
+  "seccion": "Módulo 3",
+  "prueba": "Entrada inválida k₁ = «0»",
+  "estado": "APROBADO",
+  "detalle": "El parámetro 'k1' debe ser mayor que cero (se recibió 0)."
+ },
+ {
+  "seccion": "Módulo 3",
+  "prueba": "Entrada inválida c₂ = «-5»",
+  "estado": "APROBADO",
+  "detalle": "El parámetro 'c2' no puede ser negativo (se recibió -5)."
+ },
+ {
+  "seccion": "Módulo 3",
+  "prueba": "Entrada inválida V = «0»",
+  "estado": "APROBADO",
+  "detalle": "El parámetro 'V' debe ser mayor que cero (se recibió 0)."
+ },
+ {
+  "seccion": "Módulo 3",
+  "prueba": "Entrada inválida L = «0»",
+  "estado": "APROBADO",
+  "detalle": "El parámetro 'L' debe ser mayor que cero (se recibió 0)."
+ },
+ {
+  "seccion": "Módulo 3",
+  "prueba": "Entrada inválida x₁(0) = «uno»",
+  "estado": "APROBADO",
+  "detalle": "El campo «x₁(0)» debe ser un número (se escribió «uno»)."
+ },
+ {
+  "seccion": "Módulo 3",
+  "prueba": "Entrada inválida amplitud modal = «abc»",
+  "estado": "APROBADO",
+  "detalle": "El campo «amplitud modal» debe ser un número (se escribió «abc»)."
+ },
+ {
+  "seccion": "Menú y ventana",
+  "prueba": "Barra de menú con Archivo y Ayuda",
+  "estado": "APROBADO",
+  "detalle": "['Archivo', 'Ayuda']"
+ },
+ {
+  "seccion": "Menú y ventana",
+  "prueba": "Archivo: guardar resultados, guardar gráfica, cargar datos y salir",
+  "estado": "APROBADO",
+  "detalle": "['Guardar resultados (CSV + PNG)...', 'Guardar gráfica (PNG)...', 'Cargar datos experimentales (decremento logarítmico)...', 'Salir']"
+ },
+ {
+  "seccion": "Menú y ventana",
+  "prueba": "Archivo › Guardar resultados crea CSV y PNG",
+  "estado": "APROBADO",
+  "detalle": ""
+ },
+ {
+  "seccion": "Menú y ventana",
+  "prueba": "Archivo › Guardar gráfica crea PNG",
+  "estado": "APROBADO",
+  "detalle": ""
+ },
+ {
+  "seccion": "Menú y ventana",
+  "prueba": "Archivo › Cargar datos experimentales estima ζ (real 0,06)",
+  "estado": "APROBADO",
+  "detalle": "['ζ estimado = δ/√(4π²+δ²) = 0.0577']"
+ },
+ {
+  "seccion": "Menú y ventana",
+  "prueba": "CSV experimental inválido muestra error sin cerrar",
+  "estado": "APROBADO",
+  "detalle": ""
+ },
+ {
+  "seccion": "Menú y ventana",
+  "prueba": "Ayuda › Instrucciones abre una ventana con el texto de ayuda",
+  "estado": "APROBADO",
+  "detalle": ""
+ },
+ {
+  "seccion": "Menú y ventana",
+  "prueba": "Ayuda › Acerca de muestra información",
+  "estado": "APROBADO",
+  "detalle": ""
+ },
+ {
+  "seccion": "Menú y ventana",
+  "prueba": "Archivo › Salir pide confirmación y Cancelar mantiene la app",
+  "estado": "APROBADO",
+  "detalle": ""
+ },
+ {
+  "seccion": "Menú y ventana",
+  "prueba": "Ninguna excepción no controlada durante toda la auditoría",
+  "estado": "APROBADO",
+  "detalle": "[]"
+ },
+ {
+  "seccion": "Menú y ventana",
+  "prueba": "Archivo › Salir con Aceptar cierra la aplicación",
+  "estado": "APROBADO",
+  "detalle": ""
+ }
+]

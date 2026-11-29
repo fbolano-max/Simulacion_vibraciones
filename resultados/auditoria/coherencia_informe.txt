@@ -1,0 +1,71 @@
+[APROBADO] ωd del ejemplo del módulo 1: «\SI{19.90}{\radian\per\second}»
+[APROBADO] raíz s1 del sobreamortiguado: «s_1=\SI{-5.36}»
+[APROBADO] Amplitud X del módulo 2: «$X=\SI{58.5}{\milli\metre}$»
+[APROBADO] Factor M del módulo 2: «4,68 veces»
+[APROBADO] mX/(m0 e) del desbalance r = 2: «$mX/(m_0e)=1,32$»
+[APROBADO] Tabla RMSE, fila Sin amortiguamiento: «\num{1.04e-10} & \num{7.10e-10} & \num{5.04e-12} & \num{2.24e-10} & \num{4.29e-8}»
+[APROBADO] Tabla RMSE, fila Subamortiguado: «\num{3.45e-12} & \num{2.29e-11} & \num{2.10e-13} & \num{1.57e-11} & \num{1.18e-9}»
+[APROBADO] Tabla RMSE, fila Críticamente amortiguado: «\num{1.32e-13} & \num{1.45e-12} & \num{2.47e-13} & \num{3.55e-13} & \num{1.46e-10}»
+[APROBADO] Tabla RMSE, fila Sobreamortiguado: «\num{1.94e-13} & \num{2.22e-12} & \num{4.89e-14} & \num{2.22e-12} & \num{4.74e-10}»
+[APROBADO] Variación de energía (ζ = 0): «2,6\times10^{-8}»
+[APROBADO] Razón de convergencia RK4 mínima: «16,0»
+[APROBADO] Razón de convergencia RK4 máxima: «16,4»
+[APROBADO] RMSE forzado mínimo: «\num{1.2e-13}»
+[APROBADO] RMSE forzado máximo: «\SI{5.2e-11}»
+[APROBADO] RMSE resonancia sin amortiguamiento: «\SI{4.8e-9}»
+[APROBADO] RMSE 2 GDL sin amortiguamiento: «\SI{9.5e-11}»
+[APROBADO] RMSE 2 GDL con amortiguamiento: «\SI{5.6e-14}»
+[APROBADO] Peso en vacío: «\SI{1580}{\kilo\gram}»
+[APROBADO] Peso en vacío Mercedes-Benz USA: «(\SI{1606}{\kilo\gram})»
+[APROBADO] Suma de las cuatro esquinas: «=\SI{1732}{\kilo\gram}»
+[APROBADO] Masa suspendida: «\SI{395}{\kilo\gram}»
+[APROBADO] Masa no suspendida: «\SI{38}{\kilo\gram}»
+[APROBADO] Rigidez de la suspensión: «\SI{29300}{\newton\per\metre}»
+[APROBADO] Amortiguamiento: «\SI{3000}{\newton\second\per\metre}»
+[APROBADO] Rigidez del neumático: «\SI{290000}{\newton\per\metre}»
+[APROBADO] Amortiguamiento del neumático: «\SI{3100}{\newton\second\per\metre}»
+[APROBADO] ωn: «\SI{8.61}{\radian\per\second}»
+[APROBADO] fn: «f_n=\SI{1.37}{\hertz}»
+[APROBADO] cc: «\SI{6804}{\newton\second\per\metre}»
+[APROBADO] ζ: «\zeta=\frac{3000}{6804}=0,44»
+[APROBADO] ωd del vehículo: «\SI{7.73}{\radian\per\second}»
+[APROBADO] Deflexión estática: «\SI{13.2}{\centi\metre}»
+[APROBADO] Masa con peso bruto: «\SI{472.5}{\kilo\gram}»
+[APROBADO] fn con peso bruto: «$f_n=\SI{1.25}{\hertz}$, $\zeta=0,40$»
+[APROBADO] Deflexión con peso bruto: «deflexión de \SI{15.8}{\centi\metre}»
+[APROBADO] f1: «f_1=\SI{1.306}{\hertz}»
+[APROBADO] f2: «f_2=\SI{14.60}{\hertz}»
+[APROBADO] Modo 1: «[0,093;\;1]»
+[APROBADO] Modo 2: «[-1;\;0,009]»
+[APROBADO] ζ1 modal: «\zeta_1=0,391»
+[APROBADO] ζ2 modal: «\zeta_2=0,905»
+[APROBADO] Tabla reductor 10 km/h: «10 & 8,9 & 1,75 & 1,6 & 3,76»
+[APROBADO] Tabla reductor 20 km/h: «20 & 9,6 & 3,99 & 4,3 & 2,59»
+[APROBADO] Tabla reductor 30 km/h: «30 & 8,8 & 6,75 & 6,3 & 1,47»
+[APROBADO] Tabla reductor 40 km/h: «40 & 7,7 & 8,99 & 6,3 & 0,58»
+[APROBADO] Vcrit 1 GDL: «\SI{49.3}{\kilo\metre\per\hour},»
+[APROBADO] r de la captura a 45 km/h: «$r=0,912$»
+[APROBADO] Vcrit modo 1: «V_{crit,\,\mathrm{modo}\,1}=f_1\lambda=\SI{47.0}»
+[APROBADO] Velocidad del pico |X2/Y|: «\SI{43.6}{\kilo\metre\per\hour}, con amplificación 1,73»
+[APROBADO] Pico 1 GDL: «predice 1,57 a \SI{43.3}»
+[APROBADO] Vcrit modo 2: «\SI{525}{\kilo\metre\per\hour}»
+[APROBADO] RMS ondulada 20 km/h: «\SI{0.10}{\metre\per\second\squared} a \SI{20}»
+[APROBADO] RMS ondulada 45 km/h: «\SI{0.75}{\metre\per\second\squared} a \SI{45}»
+[APROBADO] RMS ondulada 80 km/h: «\SI{1.10}{\metre\per\second\squared} a \SI{80}»
+[APROBADO] Tabla propuesta Original: «1,37 & 0,44 & 1,73 & 0,210 & 3,99 & 0,71»
+[APROBADO] Tabla propuesta c −20 %: «1,37 & 0,35 & 1,99 & 0,177 & 4,25 & 0,82»
+[APROBADO] Tabla propuesta k −20 % y c −15 %: «1,23 & 0,42 & 1,75 & 0,183 & 3,76 & 0,69»
+[APROBADO] Tabla propuesta k −20 %: «1,23 & 0,49 & 1,60 & 0,208 & 3,62 & 0,64»
+[APROBADO] Reducción de |X2/Y|max: «baja un \SI{7.8}{\percent}»
+[APROBADO] Reducción RMS ondulada: «baja un \SI{10.5}{\percent}»
+[APROBADO] Reducción pico reductor: «baja un \SI{9.3}{\percent}»
+[APROBADO] Cambio 4-8 Hz (propuesta): «(frente a \SI{1}{\percent} con la propuesta)»
+[APROBADO] Cambio 4-8 Hz (solo c): «un \SI{16}{\percent} (frente a»
+[APROBADO] Aumento del recorrido: «aumenta un \SI{6}{\percent}»
+[APROBADO] k propuesta: «($k=\SI{23440}{\newton\per\metre}$)»
+[APROBADO] fn y ζ propuesta: «$f_n=\SI{1.23}{\hertz}$, en el centro»
+[APROBADO] ζ propuesta: «$\zeta$ sube a 0,49»
+[APROBADO] Deflexión estática propuesta: «de 13,2 a \SI{16.5}{\centi\metre}»
+[APROBADO] Número de pruebas automáticas citado: «37 pruebas automáticas»
+
+TOTAL: 69 valores, 69 coinciden, 0 no coinciden

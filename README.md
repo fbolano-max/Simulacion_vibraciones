@@ -88,7 +88,7 @@ Simulador_Python/
 └── resultados/              # figuras, JSON y capturas generadas
 ```
 
-## Ejecutable sin Python (bonificación opcional)
+## Ejecutable sin Python 
 
 ```bash
 pip install pyinstaller

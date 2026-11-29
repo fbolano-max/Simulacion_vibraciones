@@ -88,29 +88,7 @@ Simulador_Python/
 └── resultados/              # figuras, JSON y capturas generadas
 ```
 
-## Ejecutable sin Python 
 
-```bash
-pip install pyinstaller
-pyinstaller --onefile --windowed --name SimuladorVibraciones main.py
-# El ejecutable queda en dist/. Debe generarse en el mismo sistema operativo en el que se usará.
-```
-
-## Repositorio en GitHub
-
-```bash
-git init
-git add .
-git commit -m "Versión inicial del simulador"
-git branch -M main
-git remote add origin https://github.com/USUARIO/simulador-vibraciones.git
-git push -u origin main
-```
-
-La guía exige commits de **todos** los integrantes: cada persona debe hacer sus propios
-commits desde su cuenta (por ejemplo, una persona el módulo 2 y otra el caso de estudio).
-
-## Librerías
 
 NumPy, SciPy (`solve_ivp`, `linalg.eigh`, `signal.find_peaks`), Matplotlib
 (`FigureCanvasTkAgg`, `NavigationToolbar2Tk`, `animation`), pandas y Tkinter/ttk.

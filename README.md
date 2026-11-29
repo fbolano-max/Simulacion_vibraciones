@@ -50,7 +50,7 @@ res = sol.resolver_1gdl(s, t_final=5.0)
 x_an, v_an = sol.libre_analitica(s, res["t"])
 print("RMSE =", sol.rmse(res["x"], x_an), "m")
 
-q = Sistema2GDL(m1=45, m2=442.16, k1=200000, k2=26994, c1=0, c2=1725)
+q = Sistema2GDL(m1=38, m2=395, k1=290000, k2=29300, c1=3100, c2=3000)
 w, phi = q.modos()          # rad/s y modos normalizados a la masa
 ```
 
@@ -59,7 +59,7 @@ w, phi = q.modos()          # rad/s y modos normalizados a la masa
 ```bash
 python -m unittest discover -s tests -v                 # 37 pruebas
 python herramientas/verificacion.py resultados          # tablas de RMSE y fig_regimenes.png
-python herramientas/caso_estudio.py resultados          # caso Mazda 6: figuras y caso_estudio.json
+python herramientas/caso_estudio.py resultados          # caso Mercedes-AMG SLC 43: figuras y caso_estudio.json
 python herramientas/generar_datos_ejemplo.py            # CSV sintético para el decremento logarítmico
 python herramientas/coherencia_informe.py ../Informe_Overleaf/main.tex resultados   # cifras del informe = simulador
 # Auditoría de la interfaz real (119 comprobaciones; en Windows/macOS sin xvfb-run):
